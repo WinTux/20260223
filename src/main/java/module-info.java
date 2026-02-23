@@ -7,7 +7,7 @@ module com.wintux.j {
 	requires java.naming; 
 
     opens com.wintux.j to javafx.fxml;
-    opens com.wintux.j.Models to org.hibernate.orm.core;
+    opens com.wintux.j.Models to org.hibernate.orm.core, javafx.base;
     exports com.wintux.j;
     
     

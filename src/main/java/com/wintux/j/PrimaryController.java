@@ -19,12 +19,15 @@ import javafx.fxml.FXML;
 import javafx.fxml.Initializable;
 import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
+import javafx.scene.control.cell.PropertyValueFactory;
 
 public class PrimaryController implements Initializable{
 	@FXML
     private TableView<Estudiante> tabla;
-    //@FXML
-	//private TableColumn<Estudiante, Integer> colMatricula;
+    @FXML
+	private TableColumn<Estudiante, Integer> colMatricula;
+    @FXML
+	private TableColumn<Estudiante, String> colNombre;
 	
 	@FXML
     private void switchToSecondary() throws IOException {
@@ -57,6 +60,9 @@ public class PrimaryController implements Initializable{
 			  System.out.println("Apellido: "+ e.getApellido());
 		  }
 		  
+		  
+		  colMatricula.setCellValueFactory(new PropertyValueFactory<>("Matricula"));
+		  colNombre.setCellValueFactory(new PropertyValueFactory<>("Nombre"));
 		  ObservableList<Estudiante> listaEstudiantes;
 		  listaEstudiantes = FXCollections.observableArrayList(estudiantes);
 		  tabla.setItems(listaEstudiantes);

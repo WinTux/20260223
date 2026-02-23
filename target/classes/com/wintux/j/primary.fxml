@@ -9,8 +9,8 @@
    <children>
       <TableView fx:id="tabla" layoutX="44.0" layoutY="58.0" prefHeight="233.0" prefWidth="381.0">
         <columns>
-          <TableColumn prefWidth="75.0" text="C1" />
-          <TableColumn prefWidth="114.0" text="C2" />
+          <TableColumn fx:id="colMatricula" prefWidth="75.0" text="C1" />
+          <TableColumn fx:id="colNombre" prefWidth="114.0" text="C2" />
         </columns>
       </TableView>
    </children>
