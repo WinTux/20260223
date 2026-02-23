@@ -38,9 +38,9 @@
         <property name="hibernate.hbm2ddl.auto">none</property>
 
         <!-- Entidades -->
-        <mapping class="com.pepe.j.Models.Carrera"/>
-        <mapping class="com.pepe.j.Models.Estudiante"/>
-        <mapping class="com.pepe.j.Models.Docente"/>
+        <mapping class="com.wintux.j.Models.Carrera"/>
+        <mapping class="com.wintux.j.Models.Estudiante"/>
+        <mapping class="com.wintux.j.Models.Docente"/>
 
         <mapping resource="Asignatura.hbm.xml"/>
         <mapping resource="Inscripcion.hbm.xml"/>

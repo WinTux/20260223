@@ -3,13 +3,13 @@
   "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
   "https://hibernate.org/dtd/hibernate-mapping-3.0.dtd">
 <hibernate-mapping schema="pregrado">
-	<class name="com.pepe.j.Models.Inscripcion" table="Inscripcion">
+	<class name="com.wintux.j.Models.Inscripcion" table="Inscripcion">
 		<id name="InscripcionID" type="int" column="InscripcionID" length="6">
 			<generator class="identity" />
 		</id>
 		<property name="FechaInscripcion" type="java.time.LocalDate" column="FechaInscripcion"/>
 		<property name="Calificacion" type="big_decimal" column="Calificacion" precision="3" scale="2"/>
-		<many-to-one name="asig" class="com.pepe.j.Models.Asignatura" column="AsignaturaID"/>
-		<many-to-one name="est" class="com.pepe.j.Models.Estudiante" column="EstudianteID"/>
+		<many-to-one name="asig" class="com.wintux.j.Models.Asignatura" column="AsignaturaID"/>
+		<many-to-one name="est" class="com.wintux.j.Models.Estudiante" column="EstudianteID"/>
 	</class>
 </hibernate-mapping>

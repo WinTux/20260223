@@ -1,0 +1,10 @@
+com/wintux/j/Models/Docente.class
+com/wintux/j/Models/Carrera.class
+com/wintux/j/App.class
+com/wintux/j/SecondaryController.class
+com/wintux/j/PrimaryController.class
+com/wintux/j/HibernateUtil.class
+module-info.class
+com/wintux/j/Models/Inscripcion.class
+com/wintux/j/Models/Estudiante.class
+com/wintux/j/Models/Asignatura.class

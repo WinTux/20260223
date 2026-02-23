@@ -14,7 +14,7 @@ public class HibernateUtil {
 		try {
 			StandardServiceRegistry ssr = 
 					new StandardServiceRegistryBuilder()
-					.configure("hibernate.cfg.xml")
+					.configure()
 					.build();
 			Metadata metadata = new MetadataSources(ssr)
 					.getMetadataBuilder()
